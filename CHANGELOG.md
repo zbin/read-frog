@@ -1,5 +1,13 @@
 # @read-frog/extension
 
+## 1.67.1
+
+### Patch Changes
+
+- [#2698](https://github.com/mengxi-ream/read-frog/pull/2698) [`11b5483`](https://github.com/mengxi-ream/read-frog/commit/11b54837853676bc4336439046a611070820e251) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - feat(options): show a preview on the PDF and input translation pages in every browser
+
+- [#2701](https://github.com/mengxi-ream/read-frog/pull/2701) [`9d96fcb`](https://github.com/mengxi-ream/read-frog/commit/9d96fcb6d8e229fc5003ccb34002b74051b0f165) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - feat(translation-hub): move copy to the card header, which stays in view while you scroll
+
 ## 1.67.0
 
 ### Minor Changes
